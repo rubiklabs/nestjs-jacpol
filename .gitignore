@@ -11,3 +11,5 @@ coverage
 .vscode
 .prettierrc
 .prettierignore
+*.tsbuildinfo
+yarn.lock
